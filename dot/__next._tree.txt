@@ -1,0 +1,6 @@
+:HL["/hermes-builds/dot/_next/static/chunks/17m7l7mvlrb2e.css","style"]
+:HL["/hermes-builds/dot/_next/static/media/3b6ce60adca29aff-s.p.0lqwnbayomgc0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hermes-builds/dot/_next/static/media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hermes-builds/dot/photos/team.jpg","image"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"ylGHIe7_vjdU1dNR7zUAV","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
