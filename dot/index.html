@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DOT — Websites, branding and ads</title>
+<meta name="description" content="DOT is a creative studio. We design and build websites, shape brands and logos, make AI video and image ads, and run them on Meta and Google.">
+<meta name="theme-color" content="#F3F1EC">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23131311'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23FF4B26'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="top" id="top">
+  <a class="logo" href="#top" aria-label="DOT, home">DOT<i></i></a>
+  <nav class="nav" aria-label="Main">
+    <a href="#templates">Websites</a>
+    <a href="#services">Services</a>
+    <a href="#ai-ads">AI ads</a>
+    <a href="#media-buying">Meta &amp; Google</a>
+    <a href="#process">Process</a>
+  </nav>
+  <a class="btn btn-sm" href="#contact"><span>Start a project</span></a>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero wrap">
+  <div class="hero-copy">
+    <p class="kicker in d1"><i class="dot"></i>Creative studio</p>
+    <h1 class="in d2">We build websites, and everything a business needs around one<i class="stop"></i></h1>
+    <p class="lede in d3">DOT designs and builds websites first. Along the way we shape the brand and logo, make AI video and image ads, and run them on Meta and Google.</p>
+    <div class="cta in d4">
+      <a class="btn" href="#contact"><span>Start a project</span></a>
+      <a class="link" href="#templates">See website templates
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="stage in d3">
+    <canvas id="dots" aria-hidden="true"></canvas>
+    <div class="stage-tabs" role="tablist" aria-label="What we make">
+      <button role="tab" aria-selected="true" data-f="0"><b>Websites</b><i></i></button>
+      <button role="tab" aria-selected="false" data-f="1"><b>Branding</b><i></i></button>
+      <button role="tab" aria-selected="false" data-f="2"><b>AI ads</b><i></i></button>
+      <button role="tab" aria-selected="false" data-f="3"><b>Meta &amp; Google</b><i></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- TEMPLATES -->
+<section class="sec wrap" id="templates">
+  <div class="sec-head rv">
+    <p class="kicker"><i class="dot"></i>Websites</p>
+    <h2>Pick a starting point. We make it yours<i class="stop"></i></h2>
+    <p class="sub">Four of our website templates, live on this page. Switch between them, change the colour, scroll inside, see it on a phone.</p>
+  </div>
+
+  <div class="tpl rv">
+    <div class="tpl-side">
+      <div class="tpl-list" role="tablist" aria-label="Templates">
+        <button role="tab" aria-selected="true" data-t="olea"><b>Olea</b><span>Restaurant</span></button>
+        <button role="tab" aria-selected="false" data-t="casa"><b>Casa Norte</b><span>Hotel &amp; stays</span></button>
+        <button role="tab" aria-selected="false" data-t="glow"><b>Glow Dept.</b><span>Online shop</span></button>
+        <button role="tab" aria-selected="false" data-t="still"><b>Still</b><span>Studio &amp; classes</span></button>
+      </div>
+      <div class="tpl-ctl">
+        <div class="ctl">
+          <span class="ctl-l">Colour</span>
+          <div class="swatches" id="swatches"></div>
+        </div>
+        <div class="ctl">
+          <span class="ctl-l">Screen</span>
+          <div class="seg" id="device">
+            <button data-d="desktop" aria-pressed="true" aria-label="Desktop">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M9 20h6M12 16.5V20"/></svg>
+            </button>
+            <button data-d="phone" aria-pressed="false" aria-label="Phone">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 18h2"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <p class="note">Template examples. Names, photos, prices and text are placeholders, replaced with yours.</p>
+    </div>
+
+    <div class="frame" id="frame" data-device="desktop">
+      <div class="frame-bar">
+        <span class="lights"><i></i><i></i><i></i></span>
+        <span class="url" id="url">olea-restaurant.com</span>
+      </div>
+      <div class="viewport" id="viewport">
+
+        <!-- Olea -->
+        <article class="site t-olea on" data-t="olea">
+          <div class="s-nav">
+            <span class="s-links"><a>Menu</a><a>Our story</a></span>
+            <b class="s-logo">Olea</b>
+            <span class="s-links"><a>Visit</a><a class="s-btn">Book a table</a></span>
+            <span class="s-burger"><i></i><i></i></span>
+          </div>
+          <div class="o-hero">
+            <img src="media/t-olea-1.jpg" alt="" loading="lazy">
+            <div>
+              <p>Mediterranean kitchen · Open daily from noon</p>
+              <h3>Cooked slowly, served simply.</h3>
+              <a class="s-btn">Book a table</a>
+            </div>
+          </div>
+          <div class="o-menu">
+            <div>
+              <h4>From the menu</h4>
+              <ul>
+                <li><span>Grilled halloumi, honey, thyme</span><i></i><b>42</b></li>
+                <li><span>Charred aubergine, tahini, herbs</span><i></i><b>38</b></li>
+                <li><span>Lamb shoulder, seven hours</span><i></i><b>96</b></li>
+                <li><span>Sea bream, lemon, capers</span><i></i><b>88</b></li>
+                <li><span>Orange blossom cake</span><i></i><b>34</b></li>
+              </ul>
+              <a class="s-text">See the full menu →</a>
+            </div>
+            <div class="o-pics">
+              <img src="media/t-olea-2.jpg" alt="" loading="lazy">
+              <img src="media/t-olea-3.jpg" alt="" loading="lazy">
+            </div>
+          </div>
+          <div class="o-foot"><span>12 Harbour Street</span><span>Mon–Sun 12:00–23:00</span><span>+00 000 0000</span></div>
+        </article>
+
+        <!-- Casa Norte -->
+        <article class="site t-casa" data-t="casa">
+          <div class="s-nav">
+            <b class="s-logo">Casa Norte</b>
+            <span class="s-links"><a>Rooms</a><a>Location</a><a>Breakfast</a><a class="s-btn">Check availability</a></span>
+            <span class="s-burger"><i></i><i></i></span>
+          </div>
+          <div class="c-hero">
+            <div>
+              <p class="c-tag">Nine rooms by the sea</p>
+              <h3>A quiet place to stay, five minutes from the water.</h3>
+              <div class="c-book">
+                <span><small>Check in</small>12 June</span>
+                <span><small>Check out</small>16 June</span>
+                <span><small>Guests</small>2 adults</span>
+                <a class="s-btn">Search</a>
+              </div>
+            </div>
+            <img src="media/t-casa-1.jpg" alt="" loading="lazy">
+          </div>
+          <div class="c-rooms">
+            <h4>Rooms</h4>
+            <div class="c-grid">
+              <a><img src="media/t-casa-2.jpg" alt="" loading="lazy"><b>Garden room</b><span>Sleeps 2 · from 140 a night</span></a>
+              <a><img src="media/t-casa-1.jpg" alt="" loading="lazy"><b>Terrace suite</b><span>Sleeps 3 · from 210 a night</span></a>
+              <a><img src="media/t-casa-3.jpg" alt="" loading="lazy"><b>Sea view apartment</b><span>Sleeps 4 · from 260 a night</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Glow Dept. -->
+        <article class="site t-glow" data-t="glow">
+          <div class="g-bar">Free delivery on orders over 200</div>
+          <div class="s-nav">
+            <span class="s-links"><a>Skin</a><a>Makeup</a><a>Sets</a></span>
+            <b class="s-logo">Glow Dept.</b>
+            <span class="s-links"><a>Search</a><a>Account</a><a>Bag (2)</a></span>
+            <span class="s-burger"><i></i><i></i></span>
+          </div>
+          <div class="g-hero">
+            <div>
+              <p>New in</p>
+              <h3>The everyday kit. Five things, one small bag.</h3>
+              <a class="s-btn">Shop the kit</a>
+            </div>
+            <img src="media/t-glow-1.jpg" alt="" loading="lazy">
+          </div>
+          <div class="g-grid">
+            <a><img src="media/t-glow-2.jpg" alt="" loading="lazy" style="object-position:20% 50%"><b>Brush set, 12 pieces</b><span>120</span><i>Add to bag</i></a>
+            <a><img src="media/t-glow-3.jpg" alt="" loading="lazy" style="object-position:70% 40%"><b>Day cream SPF 30</b><span>85</span><i>Add to bag</i></a>
+            <a><img src="media/t-glow-2.jpg" alt="" loading="lazy" style="object-position:85% 80%"><b>Pressed powder</b><span>64</span><i>Add to bag</i></a>
+            <a><img src="media/t-glow-1.jpg" alt="" loading="lazy" style="object-position:90% 70%"><b>Eye palette, warm</b><span>98</span><i>Add to bag</i></a>
+          </div>
+        </article>
+
+        <!-- Still -->
+        <article class="site t-still" data-t="still">
+          <div class="st-hero">
+            <img src="media/t-still-1.jpg" alt="" loading="lazy">
+            <div class="s-nav">
+              <b class="s-logo">Still</b>
+              <span class="s-links"><a>Classes</a><a>Teachers</a><a>Pricing</a><a class="s-btn">Book a class</a></span>
+              <span class="s-burger"><i></i><i></i></span>
+            </div>
+            <div class="st-copy">
+              <h3>Yoga and breathwork, morning to sunset.</h3>
+              <p>First class is free. No experience needed.</p>
+            </div>
+          </div>
+          <div class="st-sched">
+            <h4>This week</h4>
+            <ul>
+              <li><time>07:00</time><b>Morning flow</b><span>60 min · All levels</span><a class="s-btn">Book</a></li>
+              <li><time>12:30</time><b>Lunch stretch</b><span>40 min · Beginners</span><a class="s-btn">Book</a></li>
+              <li><time>18:00</time><b>Sunset yin</b><span>75 min · All levels</span><a class="s-btn">Book</a></li>
+            </ul>
+            <div class="st-pics">
+              <img src="media/t-still-2.jpg" alt="" loading="lazy">
+              <img src="media/t-still-3.jpg" alt="" loading="lazy">
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec wrap" id="services">
+  <div class="sec-head rv">
+    <p class="kicker"><i class="dot"></i>Services</p>
+    <h2>One studio for the site, the brand and the ads<i class="stop"></i></h2>
+  </div>
+
+  <div class="svc">
+    <article class="svc-row rv">
+      <div class="svc-ico">
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <rect class="draw" pathLength="1" x="5" y="8" width="38" height="30" rx="4"/>
+          <path class="draw" pathLength="1" d="M5 16h38"/>
+          <path class="draw d2" pathLength="1" d="M11 23h12M11 28h8"/>
+          <rect class="draw d2" pathLength="1" x="28" y="22" width="10" height="10" rx="2"/>
+          <circle class="pop" cx="10" cy="12" r="1.6"/>
+        </svg>
+      </div>
+      <div class="svc-t"><h3>Websites</h3><span class="tag">Main focus</span></div>
+      <p>Designed, written and built by us, from a one-page site to a full shop. Fast, easy to edit and made to be found on Google.</p>
+      <ul><li>Design &amp; build</li><li>Online shops</li><li>Booking &amp; forms</li><li>SEO basics</li><li>Hosting &amp; care</li></ul>
+    </article>
+
+    <article class="svc-row rv">
+      <div class="svc-ico">
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <path class="draw" pathLength="1" d="M8 36C8 18 22 10 40 12"/>
+          <path class="draw d2" pathLength="1" d="M8 36V24M40 12H28"/>
+          <rect class="draw d2" pathLength="1" x="5" y="33" width="6" height="6" rx="1"/>
+          <rect class="draw d2" pathLength="1" x="37" y="9" width="6" height="6" rx="1"/>
+          <circle class="pop" cx="26" cy="28" r="3.2"/>
+        </svg>
+      </div>
+      <div class="svc-t"><h3>Branding &amp; logo</h3></div>
+      <p>A name people can read, a logo that works small, and colours and type you can use everywhere without thinking about it.</p>
+      <ul><li>Logo design</li><li>Colours &amp; type</li><li>Brand guide</li><li>Social templates</li></ul>
+    </article>
+
+    <article class="svc-row rv">
+      <div class="svc-ico">
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <rect class="draw" pathLength="1" x="13" y="5" width="22" height="38" rx="4"/>
+          <path class="draw d2" pathLength="1" d="M21 19l8 5-8 5z"/>
+          <path class="draw d2" pathLength="1" d="M40 9v6M37 12h6M7 31v4M5 33h4"/>
+          <circle class="pop" cx="24" cy="38" r="1.6"/>
+        </svg>
+      </div>
+      <div class="svc-t"><h3>AI ads</h3></div>
+      <p>Video and image ads made with AI tools and edited by hand. More versions to test, without booking a shoot for each one.</p>
+      <ul><li>AI video ads</li><li>AI image ads</li><li>Scripts &amp; hooks</li><li>Every format</li></ul>
+    </article>
+
+    <article class="svc-row rv">
+      <div class="svc-ico">
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <circle class="draw" pathLength="1" cx="22" cy="26" r="16"/>
+          <circle class="draw d2" pathLength="1" cx="22" cy="26" r="9"/>
+          <path class="draw d2" pathLength="1" d="M22 26L40 8M40 8h-7M40 8v7"/>
+          <circle class="pop" cx="22" cy="26" r="2.6"/>
+        </svg>
+      </div>
+      <div class="svc-t"><h3>Meta &amp; Google ads</h3></div>
+      <p>We set up the accounts and tracking, build the campaigns, and keep adjusting them. You get one plain report on what was spent and what came back.</p>
+      <ul><li>Facebook &amp; Instagram</li><li>Google Search</li><li>YouTube</li><li>Tracking setup</li><li>Reporting</li></ul>
+    </article>
+  </div>
+</section>
+
+<!-- AI ADS -->
+<section class="night" id="ai-ads">
+  <div class="wrap sec">
+    <div class="sec-head rv">
+      <p class="kicker"><i class="dot"></i>AI ads</p>
+      <h2>One idea, cut for every placement<i class="stop"></i></h2>
+      <p class="sub">We make the video and the still versions together, so the same ad fits Reels, the feed and YouTube. Change the format to see it.</p>
+    </div>
+
+    <div class="fmt rv" role="group" aria-label="Ad format">
+      <button data-r="9/16" aria-pressed="true"><b>9:16</b><span>Reels, TikTok, Stories</span></button>
+      <button data-r="4/5" aria-pressed="false"><b>4:5</b><span>Feed</span></button>
+      <button data-r="1/1" aria-pressed="false"><b>1:1</b><span>Square</span></button>
+      <button data-r="16/9" aria-pressed="false"><b>16:9</b><span>YouTube</span></button>
+    </div>
+
+    <div class="reel rv" id="reel">
+      <figure class="ad">
+        <video muted loop playsinline preload="none" poster="media/ad-coffee.jpg" data-src="media/ad-coffee.mp4"></video>
+        <figcaption><span class="ad-brand">Café brand</span><b>Made by hand, every morning.</b><i>Order now</i></figcaption>
+      </figure>
+      <figure class="ad">
+        <video muted loop playsinline preload="none" poster="media/ad-skincare.jpg" data-src="media/ad-skincare.mp4"></video>
+        <figcaption><span class="ad-brand">Skincare brand</span><b>Two minutes. That is the routine.</b><i>Shop now</i></figcaption>
+      </figure>
+      <figure class="ad">
+        <video muted loop playsinline preload="none" poster="media/ad-sneakers.jpg" data-src="media/ad-sneakers.mp4"></video>
+        <figcaption><span class="ad-brand">Footwear brand</span><b>Built for the walk to work.</b><i>See the range</i></figcaption>
+      </figure>
+      <figure class="ad">
+        <video muted loop playsinline preload="none" poster="media/ad-food.jpg" data-src="media/ad-food.mp4"></video>
+        <figcaption><span class="ad-brand">Food brand</span><b>Breakfast in the time it takes to scroll.</b><i>Try it</i></figcaption>
+      </figure>
+    </div>
+    <p class="note rv">Placeholder clips. These are stock footage standing in until our own ads are added.</p>
+  </div>
+</section>
+
+<!-- META & GOOGLE -->
+<section class="sec wrap" id="media-buying">
+  <div class="mb">
+    <div class="mb-copy rv">
+      <p class="kicker"><i class="dot"></i>Meta &amp; Google ads</p>
+      <h2>Then we put it in front of the right people<i class="stop"></i></h2>
+      <p class="sub">A good ad still needs a well-run account behind it. We handle the set-up and the day to day, so the budget goes where it works.</p>
+      <ul class="checks">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16 9.5"/></svg><div><b>Accounts and tracking</b><span>Pixel, conversions and analytics set up properly from day one.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16 9.5"/></svg><div><b>Campaigns built around one goal</b><span>Calls, bookings or sales. Not likes.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16 9.5"/></svg><div><b>New creative, tested often</b><span>We make the ads ourselves, so fresh versions do not wait on anyone.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16 9.5"/></svg><div><b>A report you can read</b><span>What was spent, what it brought in, what we change next.</span></div></li>
+      </ul>
+    </div>
+
+    <div class="mb-demo rv">
+      <div class="seg seg-text" id="plat">
+        <button data-p="meta" aria-pressed="true">Meta</button>
+        <button data-p="google" aria-pressed="false">Google</button>
+      </div>
+      <div class="phone" id="phone" data-p="meta">
+        <div class="screen s-meta">
+          <div class="ig-top"><b>Feed</b><span></span></div>
+          <div class="ig-post">
+            <div class="ig-head"><i></i><div><b>yourbrand</b><span>Sponsored</span></div></div>
+            <div class="ig-img"><img src="media/ad-coffee.jpg" alt="" loading="lazy"><em>Made by hand, every morning.</em></div>
+            <div class="ig-cta"><span>Order now</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></div>
+            <div class="ig-act"><i></i><i></i><i></i></div>
+            <div class="ig-lines"><i></i><i></i></div>
+          </div>
+        </div>
+        <div class="screen s-google">
+          <div class="g-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span id="typed"></span><i class="caret"></i></div>
+          <div class="g-res g-ad">
+            <small><b>Sponsored</b> · yourbrand.com</small>
+            <h5>Your Brand | Fresh Coffee, Delivered Today</h5>
+            <p>Roasted this week and at your door by tomorrow. Order online in two minutes.</p>
+            <div class="g-links"><span>Order online</span><span>Menu</span><span>Locations</span></div>
+          </div>
+          <div class="g-res"><i></i><i></i><i></i></div>
+          <div class="g-res"><i></i><i></i><i></i></div>
+        </div>
+      </div>
+      <p class="note">Illustration of where your ads appear.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec wrap" id="process">
+  <div class="sec-head rv">
+    <p class="kicker"><i class="dot"></i>Process</p>
+    <h2>Four steps, no surprises<i class="stop"></i></h2>
+  </div>
+  <div class="steps-w" id="steps">
+    <div class="rail" aria-hidden="true"><i id="runner"></i></div>
+    <ol class="steps">
+      <li class="rv"><span class="n">01</span><h3>Talk</h3><p>A short call about the business, who it sells to and what the site has to do.</p></li>
+      <li class="rv"><span class="n">02</span><h3>Design</h3><p>You see the real pages in the browser, not a slideshow, and tell us what to change.</p></li>
+      <li class="rv"><span class="n">03</span><h3>Build</h3><p>We write the copy, build the site and test it on phones before anyone sees it.</p></li>
+      <li class="rv"><span class="n">04</span><h3>Launch and advertise</h3><p>The site goes live, the ads start, and we keep both improving.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec wrap contact" id="contact">
+  <div class="contact-copy rv">
+    <p class="kicker"><i class="dot"></i>Start a project</p>
+    <h2>Tell us what you need<i class="stop"></i></h2>
+    <p class="sub">Three short questions. We reply by email.</p>
+    <a class="mail" href="mailto:Dotdot@gmail.com">Dotdot@gmail.com</a>
+  </div>
+
+  <form class="form rv" id="form" novalidate>
+    <div class="form-prog" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+
+    <fieldset class="step on" data-step="0">
+      <legend>What do you need?</legend>
+      <div class="chips" id="needs">
+        <label><input type="checkbox" value="Website"><span>Website</span></label>
+        <label><input type="checkbox" value="Branding and logo"><span>Branding &amp; logo</span></label>
+        <label><input type="checkbox" value="AI video ads"><span>AI video ads</span></label>
+        <label><input type="checkbox" value="AI image ads"><span>AI image ads</span></label>
+        <label><input type="checkbox" value="Meta ads"><span>Meta ads</span></label>
+        <label><input type="checkbox" value="Google ads"><span>Google ads</span></label>
+      </div>
+      <p class="err" data-err="0"></p>
+      <div class="form-nav"><button type="button" class="btn" data-next><span>Next</span></button></div>
+    </fieldset>
+
+    <fieldset class="step" data-step="1">
+      <legend>About the business</legend>
+      <label class="field"><span>Business name</span><input type="text" id="f-biz" autocomplete="organization"></label>
+      <label class="field"><span>What should this do for you? <em>(optional)</em></span><textarea id="f-msg" rows="4"></textarea></label>
+      <p class="err" data-err="1"></p>
+      <div class="form-nav"><button type="button" class="link" data-back>Back</button><button type="button" class="btn" data-next><span>Next</span></button></div>
+    </fieldset>
+
+    <fieldset class="step" data-step="2">
+      <legend>How do we reach you?</legend>
+      <label class="field"><span>Your name</span><input type="text" id="f-name" autocomplete="name"></label>
+      <label class="field"><span>Email</span><input type="email" id="f-email" autocomplete="email" inputmode="email"></label>
+      <p class="err" data-err="2"></p>
+      <div class="form-nav"><button type="button" class="link" data-back>Back</button><button type="submit" class="btn"><span>Send enquiry</span></button></div>
+    </fieldset>
+
+    <div class="step done" data-step="3">
+      <h3>Your email is ready to send<i class="stop"></i></h3>
+      <p>Your mail app should have opened with the message filled in. Press send there and it reaches us. If nothing opened, use one of these:</p>
+      <div class="done-act">
+        <a class="btn" id="gmail" target="_blank" rel="noopener"><span>Open in Gmail</span></a>
+        <button type="button" class="link" id="copy">Copy the message</button>
+      </div>
+      <pre id="preview"></pre>
+    </div>
+  </form>
+</section>
+
+</main>
+
+<footer class="foot wrap">
+  <a class="logo" href="#top" aria-label="DOT, back to top">DOT<i></i></a>
+  <nav aria-label="Footer">
+    <a href="#templates">Websites</a>
+    <a href="#services">Services</a>
+    <a href="#ai-ads">AI ads</a>
+    <a href="#media-buying">Meta &amp; Google</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <span>© 2026 DOT</span>
+</footer>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>
